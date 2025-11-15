@@ -1,0 +1,66 @@
+{
+  "timestamp": "20251108_195230",
+  "version": "1.0",
+  "arquitectura": {
+    "capas": [
+      100,
+      7,
+      5,
+      3
+    ],
+    "num_capas_ocultas": 2,
+    "total_neuronas_ocultas": 12,
+    "activacion": "sigmoidal",
+    "bias_inicial": 0.3
+  },
+  "hiperparametros": {
+    "learning_rate": 0.1,
+    "momento": 0.3,
+    "min_epocas": 100,
+    "max_epocas": 3000,
+    "paciencia": 200,
+    "min_delta": 0.0001
+  },
+  "dataset": {
+    "nombre": "dataset_1000_val30",
+    "tamanio_total": 1000,
+    "porcentaje_train": 60,
+    "porcentaje_val": 30,
+    "porcentaje_test": 10
+  },
+  "resultados": {
+    "epocas_completadas": 300,
+    "mejor_epoca": 100,
+    "razon_parada": "early_stopping_activado",
+    "fase_parada": "early_stopping",
+    "error_train": 7.073512783871743e-05,
+    "precision_train": 1.0,
+    "error_val": 0.010916176787384662,
+    "precision_val": 0.9866666666666667,
+    "mejor_error_val": 0.010860800519904656,
+    "error_test": 0.03550243725042682,
+    "precision_test": 0.9494949494949495,
+    "gap_train_val": 0.013333333333333308,
+    "gap_train_test": 0.0505050505050505
+  },
+  "historial_estadisticas": {
+    "error_train": {
+      "min": 7.073512783871743e-05,
+      "max": 0.33045932870512684,
+      "media": 0.003605918762980147,
+      "final": 7.073512783871743e-05,
+      "num_epocas": 300
+    },
+    "error_val": {
+      "min": 0.01084385307761039,
+      "max": 0.31518200758775333,
+      "media": 0.0135393411165909,
+      "final": 0.010916176787384662,
+      "num_epocas": 300
+    }
+  },
+  "metadatos_adicionales": {
+    "rank_en_dataset": 1,
+    "total_configs_evaluadas": 256
+  }
+}
